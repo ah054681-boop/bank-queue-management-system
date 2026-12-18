@@ -1,0 +1,27 @@
+{
+    "next_token": 103,
+    "customers": [
+        {
+            "token": 101,
+            "name": "Ahsan",
+            "service": "Cash Deposit",
+            "vip": false,
+            "status": "Waiting",
+            "created": "2026-12-03 20:44:10"
+        },
+        {
+            "token": 102,
+            "name": "akk",
+            "service": "Cash Withdrawal",
+            "vip": false,
+            "status": "Waiting",
+            "created": "2026-12-03 20:44:34"
+        }
+    ],
+    "normal_queue": [
+        101,
+        102
+    ],
+    "vip_queue": [],
+    "served": []
+}
